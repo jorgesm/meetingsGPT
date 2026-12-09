@@ -75,6 +75,6 @@ Chunks are as long as `--chunk-ms` allows (`DEFAULT_CHUNK_MS`, 10 min): fewer cu
 ## Conventions
 
 - Ruff, line-length 100, rules `E`, `F`, `I`, `W` (see `pyproject.toml`).
-- English everywhere: code, identifiers, comments, CLI help/log/error strings, commit messages. Exception: `templates.yaml`'s prompt text (see above) is intentionally Spanish.
+- User-facing CLI help is English too; `templates.yaml`'s prompt text (see above) is the one intentionally Spanish exception.
 - Type hints on public functions; PEP 8, 4-space indent; snake_case modules, PascalCase classes.
 - API keys and ffmpeg presence are validated lazily (`get_openai_key()`, `ensure_ffmpeg()`), only when actually needed — this is why `list-types` works with no `.env` configured.
